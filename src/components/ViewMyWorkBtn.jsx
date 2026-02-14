@@ -19,7 +19,7 @@ function ViewMyWorkBtn() {
         <div>
           
        
-            <button className= 'btn btn-danger btn-sm' onClick={() => setShowModal(true)}>En savoir plus</button>
+            <button className= 'btn btn-danger btn-sm' onClick={() => setShowModal(true)}>Learn more</button>
        
 
         {user && (

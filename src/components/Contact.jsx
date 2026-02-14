@@ -8,33 +8,33 @@ function Contact() {
         {/* Titre et Introduction */}
         <div className="text-center mb-5">
           <h1 className=" fw-bold">Contact</h1>
-          <p><small>Pour me contacter en vue d'un entretien ou d'une future collaboration, merci de remplir le formulaire de contact.</small></p>
+          <p><small>To contact me for an interview or a future collaboration, please fill out the contact form.</small></p>
           <div className="mx-auto bg-primary" style={{ height: '0.2rem', width: '30%' }}></div>
         </div>
 
         <div className="row g-5">
           {/* Colonne Gauche : Formulaire */}
           <div className="col-lg-6">
-             <h2 className="h4 mb-4 border-bottom border-primary border-3 pb-2">Formulaire de contact</h2>
+             <h2 className="h4 mb-4 border-bottom border-primary border-3 pb-2">Contact form</h2>
              
             <form>
               <div className="mb-3">
-                <input type="text" className="form-control" placeholder="Votre nom" required />
+                <input type="text" className="form-control" placeholder="Your name" required />
               </div>
               <div className="mb-3">
-                <input type="email" className="form-control" placeholder="Votre adresse email" required />
+                <input type="email" className="form-control" placeholder="Your email address" required />
               </div>
               <div className="mb-3">
-                <input type="tel" className="form-control" placeholder="Votre numéro de téléphone" />
+                <input type="tel" className="form-control" placeholder="Your phone number" />
               </div>
               <div className="mb-3">
-                <input type="text" className="form-control" placeholder="Sujet" />
+                <input type="text" className="form-control" placeholder="Subject" />
               </div>
               <div className="mb-3">
-                <textarea className="form-control" rows="5" placeholder="Votre message" required></textarea>
+                <textarea className="form-control" rows="5" placeholder="Your message" required></textarea>
               </div>
               <div className="text-center">
-                <button type="submit" className="btn btn-primary px-2 py-0">Envoyer</button>
+                <button type="submit" className="btn btn-primary px-2 py-0">Send</button>
               </div>
             </form>
           </div>

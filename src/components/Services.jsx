@@ -8,17 +8,17 @@ function Services ()  {
     {
       title: "UX Design",
       iconClass: "bi bi-brush blue",
-      description: "L'UX Design est une discipline qui consiste à concevoir des produits en plaçant l'utilisateur au centre des préoccupations. L'objectif est de rendre l'expérience utilisateur la plus fluide et agréable possible."
+      description: "UX Design is a discipline that involves designing products with the user at the center of concerns. The goal is to make the user experience as smooth and enjoyable as possible."
     },
     {
       title: "Développement web",
       iconClass: "bi-code-slash",
-      description: "Le développement de sites web consiste à créer des sites internet en utilisant des langages de programmation (HTML, CSS, JavaScript, PHP, etc.) et des frameworks (Bootstrap, React, Angular, etc.)."
+      description: "Website development involves creating websites using programming languages (HTML, CSS, JavaScript, PHP, etc.) and frameworks (Bootstrap, React, Angular, etc.)."
     },
     {
-      title: "Référencement",
+      title: "SEO",
       iconClass: "bi-search",
-      description: "Le référencement naturel (SEO) est une technique qui consiste à optimiser un site web pour le faire remonter dans les résultats des moteurs de recherche (Google, Bing, Yahoo, etc.)."
+      description: "Search engine optimization (SEO) is a technique that involves optimizing a website to improve its ranking in search engine results (Google, Bing, Yahoo, etc.)."
     }
   ];
 
@@ -36,8 +36,8 @@ function Services ()  {
       {/* Section Services */}
       <section className="container py-5 mt-4">
         <div className="text-center mb-5">
-          <h1 className="fw-bold text-uppercase display-6">Mon offre de services</h1>
-          <p className="lead fs-6">Voici les prestations sur lesquelles je peux intervenir</p>
+          <h1 className="fw-bold text-uppercase display-6">My service offer</h1>
+          <p className="lead fs-6">Here are the services I can provide</p>
           <hr className="border-primary border-3 opacity-100 mx-auto" style={{ width: '40%' }} />
         </div>
 

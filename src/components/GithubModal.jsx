@@ -9,7 +9,7 @@ const GithubModal = ({ isOpen, onClose, userData }) => {
       <div className="modal-dialog modal-dialog-centered">
         <div className="modal-content bg-dark text-white border-secondary">
           <div className="modal-header border-secondary pb-1 pt-1 p-2">
-            <h5 className="modal-title small">Mon profil GitHub</h5>
+            <h5 className="modal-title small">My GitHub profile</h5>
             <button type="button" className="btn-close btn-close-white small" onClick={onClose}></button>
           </div>
           <div className="modal-body">

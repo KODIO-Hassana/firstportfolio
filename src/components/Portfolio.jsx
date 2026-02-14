@@ -15,20 +15,20 @@ function Portfolio () {
   const projects = [
     {
       title: "Fresh Food",
-      description: "Site de vente de produits frais en ligne",
-      tech: "Site réalisé avec PHP et MySQL",
+      description: "Online fresh produce store",
+      tech: "Website built with PHP and MySQL",
       image: FreshFoodImg,
     },
     {
-      title: "Restaurant Akira",
-      description: "Site de vente de produits frais en ligne",
-      tech: "Site réalisé avec WordPress",
+      title: "Akira restaurant",
+      description: "Online fresh produce store",
+      tech: "Website built with WordPress",
       image: AkiraImg,
     },
     {
-      title: "Espace bien-être",
-      description: "Site de vente de produits frais en ligne",
-      tech: "Site réalisé avec LARAVEL",
+      title: "Wellness area",
+      description: "Online fresh produce store",
+      tech: "Website built with LARAVEL",
       image: BienEtreImg,
     },
     {
@@ -38,15 +38,15 @@ function Portfolio () {
       image: SeoImg,
     },
     {
-      title: "Création d'une API",
-      description: "Création d'une API RESTFULL publique",
+      title: "Creating an API",
+      description: "Creation of a public RESTFULL API",
       tech: "PHP - SYMFONY",
       image: ApiImg,
     },
     {
-      title: "Maquette d'un site web",
-      description: "Création du prototype d'un site",
-      tech: "Réalisé avec FIGMA",
+      title: "Website mockup",
+      description: "Website prototype design",
+      tech: "Designed with FIGMA",
       image: FigmaImg,
     }
   ];
@@ -67,7 +67,7 @@ function Portfolio () {
         {/* Titre de la section */}
         <div className="mb-5">
           <h1 className="fw-bold mb-3 display-4">Portfolio</h1>
-          <p className="lead">Voici quelques-unes de mes réalisations.</p>
+          <p className="lead">Here are some of my projects.</p>
           <div className="mx-auto bg-primary" style={{ height: '0.2rem', width: '40%' }}></div>
         </div>
 

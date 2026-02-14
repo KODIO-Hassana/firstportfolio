@@ -27,8 +27,8 @@ function HeaderAboutSkills () {
         }}
       >
         <div className="container">
-          <h1 className="display-2 fw-bold">Bonjour, je suis John Doe</h1>
-          <h2 className="display-5 mb-4">Développeur web full stack</h2>
+          <h1 className="display-2 fw-bold">Hello, I'm John Doe</h1>
+          <h2 className="display-5 mb-4">Full-stack web developer</h2>
           {/* <button className="btn btn-danger btn-lg px-4 py-2"><ViewMyWorkBtn/></button> */}
           <ViewMyWorkBtn/>
         </div>
